@@ -1,0 +1,17 @@
+{
+  "name": "@jmjlabs/app-wheel-of-names",
+  "version": "1.0.0",
+  "description": "Cryptographically unbiased weighted prize & participant wheel engine built with TypeScript and HTML5 Canvas featuring CSPRNG rejection sampling, analytical ease-out spin kinematics, peg-crossing Web Audio synthesis, and elimination raffles.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
